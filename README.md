@@ -8,7 +8,13 @@ This repository contains Database Security laboratory programs and practical exp
 
 ## Laboratory Experiments
 
-### 1. SQL Injections
+### 1. Access Controls
+
+| File Name | Link |
+|---|---|
+| DAC.sql | [View File](Access%20Controls/DAC.sql) |
+
+### 2. SQL Injections
 
 | File Name | Link |
 |---|---|
@@ -17,12 +23,14 @@ This repository contains Database Security laboratory programs and practical exp
 | sql injection v.02.py | [View File](SQL%20Injections/sql%20injection%20v.02.py) |
 | SQL INJECTION V.03.py | [View File](SQL%20Injections/SQL%20INJECTION%20V.03.py) |
 
-### 2. University Database
+### 3. University Database
 
 | File Name | Link |
 |---|---|
 | advisor data.sql | [View File](University%20Database/advisor%20data.sql) |
 | Assignment Queries.sql | [View File](University%20Database/Assignment%20Queries.sql) |
+| assignment_2_a.sql | [View File](University%20Database/assignment_2_a.sql) |
+| assignment_2_b.sql | [View File](University%20Database/assignment_2_b.sql) |
 | Classroom data.sql | [View File](University%20Database/Classroom%20data.sql) |
 | course data.sql | [View File](University%20Database/course%20data.sql) |
 | Department data.sql | [View File](University%20Database/Department%20data.sql) |
@@ -37,6 +45,6 @@ This repository contains Database Security laboratory programs and practical exp
 
 ---
 
-**Total Files:** 17
+**Total Files:** 20
 
 *README automatically generated using GitHub Actions.*
