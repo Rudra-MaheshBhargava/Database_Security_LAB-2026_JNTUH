@@ -14,7 +14,17 @@ This repository contains Database Security laboratory programs and practical exp
 |---|---|
 | DAC.sql | [View File](Access%20Controls/DAC.sql) |
 
-### 2. SQL Injections
+### 2. RefinedLattice
+
+| File Name | Link |
+|---|---|
+| index.html | [View File](RefinedLattice/index.html) |
+| permissions.svg | [View File](RefinedLattice/permissions.svg) |
+| README.md | [View File](RefinedLattice/README.md) |
+| script.js | [View File](RefinedLattice/script.js) |
+| style.css | [View File](RefinedLattice/style.css) |
+
+### 3. SQL Injections
 
 | File Name | Link |
 |---|---|
@@ -23,7 +33,7 @@ This repository contains Database Security laboratory programs and practical exp
 | sql injection v.02.py | [View File](SQL%20Injections/sql%20injection%20v.02.py) |
 | SQL INJECTION V.03.py | [View File](SQL%20Injections/SQL%20INJECTION%20V.03.py) |
 
-### 3. University Database
+### 4. University Database
 
 | File Name | Link |
 |---|---|
@@ -45,6 +55,6 @@ This repository contains Database Security laboratory programs and practical exp
 
 ---
 
-**Total Files:** 20
+**Total Files:** 25
 
 *README automatically generated using GitHub Actions.*
