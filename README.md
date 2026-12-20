@@ -14,15 +14,15 @@ This repository contains Database Security laboratory programs and practical exp
 |---|---|
 | DAC.sql | [View File](Access%20Controls/DAC.sql) |
 
-### 2. RefinedLattice
+### 2. Lattice Representation
 
 | File Name | Link |
 |---|---|
-| index.html | [View File](RefinedLattice/index.html) |
-| permissions.svg | [View File](RefinedLattice/permissions.svg) |
-| README.md | [View File](RefinedLattice/README.md) |
-| script.js | [View File](RefinedLattice/script.js) |
-| style.css | [View File](RefinedLattice/style.css) |
+| index.html | [View File](Lattice%20Representation/index.html) |
+| permissions.svg | [View File](Lattice%20Representation/permissions.svg) |
+| README.md | [View File](Lattice%20Representation/README.md) |
+| script.js | [View File](Lattice%20Representation/script.js) |
+| style.css | [View File](Lattice%20Representation/style.css) |
 
 ### 3. SQL Injections
 
