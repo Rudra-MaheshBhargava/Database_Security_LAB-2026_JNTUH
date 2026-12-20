@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Member access lattice</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <small>DATABASE SECURITY LAB</small>
+  <h1>Member access lattice</h1>
+  <main>
+    <section>
+      <header><h2><label for="count">Members</label></h2>
+        <select id="count"></select>
+      </header>
+      <div class="row"><b>ID</b><b>Name</b><b>Position</b></div>
+      <div id="people"></div>
+      <h2>Position permissions</h2>
+      <p>Members with the same position share permissions. New positions start with no access.</p>
+      <table>
+        <thead><tr><th>Position</th><th>Read</th><th>Write</th></tr></thead>
+        <tbody id="permissions"></tbody>
+      </table>
+    </section>
+    <section>
+      <header><h2>Member subsets</h2><output id="stats"></output></header>
+      <p>Each step up adds one member. Select a node to see which permissions everyone in the group shares.</p>
+      <div id="details" aria-live="polite"></div>
+      <label>Zoom <input type="range" id="zoom" min="1" max="160" value="100"></label>
+      <div id="plot"><svg id="svg" aria-label="Interactive member subsets"></svg></div>
+      <img src="permissions.svg" alt="Purple means read and write, green read only, orange write only, grey no access.">
+    </section>
+  </main>
+  <p>Offline simulation. Reloading restores the sample members.</p>
+</body>
+</html>

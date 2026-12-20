@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 26" font-family="system-ui" font-size="14">
+  <title>Permission colours</title>
+  <g fill="#4f46e5"><circle cx="8" cy="13" r="5"/><text x="20" y="18">Read + Write</text></g>
+  <g fill="#00765c"><circle cx="143" cy="13" r="5"/><text x="155" y="18">Read only</text></g>
+  <g fill="#a34f09"><circle cx="253" cy="13" r="5"/><text x="265" y="18">Write only</text></g>
+  <g fill="#52637d"><circle cx="367" cy="13" r="5"/><text x="379" y="18">No access</text></g>
+</svg>
